@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Google Search",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "MgqnRaETkkam8KruWeW0sQ",
+  "Reference": "gE9ugKtdSkmvaJYJQThNrw/MgqnRaETkkam8KruWeW0sQ",
+  "ParentRef": "gE9ugKtdSkmvaJYJQThNrw/JoxK5xsguE6Tfe9xLPBOdg",
+  "Created": "2026-02-09T23:37:18.4698145Z",
+  "Updated": "2026-02-09T23:37:18.4698145Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

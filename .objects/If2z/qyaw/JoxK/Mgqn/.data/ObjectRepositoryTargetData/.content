@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Fpcl01ccT06QIm1l2b_YoQ" Reference="gE9ugKtdSkmvaJYJQThNrw/MgqnRaETkkam8KruWeW0sQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com" CVScreenId="f8334dad-8383-4f1a-9ac4-b9d6c72a1697" CvElementArea="322, 608, 167, 50" CvTextArea="344, 623, 122, 21" CvTextArgument="Google Search" CvType="Button" DesignTimeRectangle="325, 612, 162, 45" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='button' css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;center&amp;gt;input' tag='INPUT' type='submit' /&gt;" Guid="981b0486-472d-40fe-9c67-f7de34f5731a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1bebb15c987cfa80838560e63a14164b.jpg" xmlns="">0klNnFhRU3U2vI9HP_lgmXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
